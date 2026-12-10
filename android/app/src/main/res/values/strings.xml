@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="control_service_description">Lets the Mac you are mirroring to tap, swipe and type on this phone. It only acts while mirroring is on and you allowed control in MyrMyr. To type, it reads the text field that has focus so it can insert text at the cursor; nothing is collected or sent anywhere.</string>
+</resources>

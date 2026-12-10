@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>MyrMyr</string>
+    <key>CFBundleDisplayName</key>
+    <string>MyrMyr</string>
+    <key>CFBundleIdentifier</key>
+    <string>app.myrmyr.receiver</string>
+    <key>CFBundleExecutable</key>
+    <string>MyrMyr</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>__VERSION__</string>
+    <key>CFBundleVersion</key>
+    <string>__VERSION__</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.productivity</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>MyrMyr listens on your network so your phone can show its screen on this Mac, and control this Mac if you turn that on.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_myrmyr._tcp</string>
+    </array>
+</dict>
+</plist>

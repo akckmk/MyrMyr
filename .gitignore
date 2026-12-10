@@ -1,0 +1,23 @@
+# Kept out of the public repository
+DO NOT USE/
+*.gslides
+.DS_Store
+
+# Build output (finished apps are attached to GitHub Releases instead)
+dist/
+build/
+.build/
+.swiftpm/
+.gradle/
+.kotlin/
+bin/
+obj/
+local.properties
+.idea/
+*.iml
+
+# Personal working notes and old snapshots: kept in the folder, never published
+CHANGELOG.md
+MyrMyr Slide Deck.pdf
+MyrMyr Slide Deck.pptx
+docs/slide-deck-outline.json
